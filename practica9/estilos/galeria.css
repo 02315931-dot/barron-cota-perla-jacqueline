@@ -1,0 +1,93 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+
+body{
+	background: white;
+	font-family: verdana;
+	
+}
+
+.contenedor{
+	width: 80%;
+	background:white ;
+	margin:  auto;
+}
+
+
+
+
+main .galeria .foto{
+	width: 300px;
+	height: 300px;
+	background: mediumpurple;
+	margin: 15px;
+}
+
+
+/*aqui pondremos las
+ medidas de las fotos*/
+
+
+ main .foto img{
+ 	width: 100%;
+ }
+
+main .galeria{
+	padding: 15px;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-evenly;
+}
+
+/*aqui trabajare en header*/
+
+
+header{
+	background: mediumpurple;
+}
+
+.precentacion .perfil{
+	width: 200px;
+	height: 200px;
+	background: gray;
+	border-radius: 100%;
+
+}
+/*aqui va la foto*/
+
+.presentacion .perfil img{
+	width: 100%;
+	border-radius: 100%;
+}
+
+.presentacion .contacto{
+	background: white;
+	width: 60%;
+	margin: 10px;
+	padding: 15px;
+	border-radius: 10px;
+}
+
+.presentacion{
+	display: flex;
+	justify-content: space-evenly;
+	padding: 15px;
+}
+
+.botones a{
+	display: inline-block;
+	text-decoration: none;
+	color:white ;
+	background: #0095f5;
+	padding: 5px 15px;
+	border-radius: 5px;
+
+}
+
+.contacto h2, p, .botones{
+	margin: 15px;
+}
